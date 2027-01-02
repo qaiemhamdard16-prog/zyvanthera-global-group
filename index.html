@@ -217,5 +217,30 @@ document.documentElement.lang=lang;
 document.body.dir=lang==="en"?"ltr":"rtl";
 }
 </script>
-</body>
+<section id="customer-form" style="padding:30px;background:#f5f5f5;color:#111;text-align:center;">
+  <h2>Customer Request Form</h2>
+  <form onsubmit="sendRequest(event)">
+    <input id="customerName" placeholder="Your Name" required><br><br>
+    <input id="customerPhone" placeholder="Your Phone" required><br><br>
+    <select id="serviceType" required>
+      <option value="">Select Service</option>
+      <option>English Learning</option>
+      <option>Translation</option>
+    </select><br><br>
+    <textarea id="customerMessage" placeholder="Your Message" required></textarea><br><br>
+    <button type="submit">Send Request on WhatsApp</button>
+  </form>
+</section>
+
+<script>
+function sendRequest(event) {
+  event.preventDefault();
+  const name = document.getElementById("customerName").value;
+  const phone = document.getElementById("customerPhone").value;
+  const service = document.getElementById("serviceType").value;
+  const message = document.getElementById("customerMessage").value;
+  const text = `Name: ${name}\nPhone: ${phone}\nService: ${service}\nMessage: ${message}`;
+  window.open("https://wa.me/93703607465?text=" + encodeURIComponent(text), "_blank");
+}
+</script></body>
 </html>
