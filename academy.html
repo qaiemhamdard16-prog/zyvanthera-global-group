@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZYVANTHERA ACADEMY</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f7f7f4;color:#17243a;line-height:1.8}
+header{background:#101c32;color:white;text-align:center;padding:35px 15px}
+h1{color:#e6ca87}
+nav{text-align:center;background:#203653;padding:15px}
+nav a{color:white;text-decoration:none;margin:10px}
+section{text-align:center;padding:45px 7%}
+.card{background:white;padding:25px;margin:15px auto;max-width:650px;border-radius:10px;box-shadow:0 3px 15px #0001}
+button,.btn{background:#d9bd79;color:#101c32;padding:12px 20px;border:0;border-radius:5px;text-decoration:none;cursor:pointer;font-weight:bold;margin:5px}
+footer{text-align:center;background:#091323;color:white;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>ZYVANTHERA ACADEMY</h1>
+<p>Innovating Today, Empowering Tomorrow</p>
+<p data-i="tagline">Learn Today. Lead Tomorrow.</p>
+</header>
+
+<div style="text-align:center;padding:12px;background:#172b49">
+<button onclick="setLang('en')">English</button>
+<button onclick="setLang('ps')">پښتو</button>
+<button onclick="setLang('fa')">دری</button>
+</div>
+
+<nav>
+<a href="index.html" data-i="home">Home</a>
+<a href="#courses" data-i="courses">Courses</a>
+<a href="#contact" data-i="contact">Contact</a>
+</nav>
+
+<section>
+<h2 data-i="welcome">Welcome to ZYVANTHERA ACADEMY</h2>
+<p data-i="intro">Practical online learning for students in Afghanistan and around the world.</p>
+</section>
+
+<section id="courses">
+<h2 data-i="ourCourses">Our Courses</h2>
+<div class="card">
+<h3 data-i="english">English From Zero</h3>
+<p data-i="englishText">Beginner English lessons with vocabulary, pronunciation, sentences and speaking practice.</p>
+<a class="btn" href="https://wa.me/93703607465" data-i="enroll">Ask About Enrollment</a>
+</div>
+<div class="card">
+<h3 data-i="languages">Language Learning</h3>
+<p data-i="languagesText">Practical language learning and communication support.</p>
+<a class="btn" href="https://wa.me/93703607465" data-i="details">Request Information</a>
+</div>
+</section>
+
+<section id="contact">
+<h2 data-i="contactTitle">Contact Our Academy</h2>
+<p data-i="contactText">Contact us for course information and enrollment.</p>
+<a class="btn" href="https://wa.me/93703607465">WhatsApp</a>
+</section>
+
+<footer>© 2027 ZYVANTHERA GLOBAL GROUP</footer>
+
+<script>
+const words={
+en:{
+tagline:"Learn Today. Lead Tomorrow.",home:"Home",courses:"Courses",contact:"Contact",
+welcome:"Welcome to ZYVANTHERA ACADEMY",
+intro:"Practical online learning for students in Afghanistan and around the world.",
+ourCourses:"Our Courses",english:"English From Zero",
+englishText:"Beginner English lessons with vocabulary, pronunciation, sentences and speaking practice.",
+enroll:"Ask About Enrollment",languages:"Language Learning",
+languagesText:"Practical language learning and communication support.",
+details:"Request Information",contactTitle:"Contact Our Academy",
+contactText:"Contact us for course information and enrollment."
+},
+ps:{
+tagline:"نن زده کړه، سبا مشري وکړه.",home:"کور",courses:"کورسونه",contact:"اړیکه",
+welcome:"ZYVANTHERA اکاډمۍ ته ښه راغلاست",
+intro:"په افغانستان او ټوله نړۍ کې د زده‌کوونکو لپاره عملي آنلاین زده‌کړې.",
+ourCourses:"زموږ کورسونه",english:"له صفره انګلیسي",
+englishText:"د نويو زده‌کوونکو لپاره د لغتونو، تلفظ، جملو او خبرو اترو تمرینونه.",
+enroll:"د نوم‌لیکنې معلومات",languages:"د ژبو زده‌کړه",
+languagesText:"د ژبو عملي زده‌کړه او د اړیکو مهارتونه.",
+details:"معلومات وغواړئ",contactTitle:"زموږ له اکاډمۍ سره اړیکه",
+contactText:"د کورسونو او نوم‌لیکنې لپاره له موږ سره اړیکه ونیسئ."
+},
+fa:{
+tagline:"امروز بیاموزید، فردا رهبری کنید.",home:"خانه",courses:"دوره‌ها",contact:"تماس",
+welcome:"به آکادمی ZYVANTHERA خوش آمدید",
+intro:"آموزش آنلاین عملی برای شاگردان در افغانستان و سراسر جهان.",
+ourCourses:"دوره‌های ما",english:"آموزش انگلیسی از صفر",
+englishText:"درس‌های ابتدایی انگلیسی شامل واژگان، تلفظ، جمله‌سازی و تمرین مکالمه.",
+enroll:"معلومات ثبت‌نام",languages:"آموزش زبان",
+languagesText:"آموزش عملی زبان و مهارت‌های ارتباطی.",
+details:"درخواست معلومات",contactTitle:"تماس با آکادمی ما",
+contactText:"برای معلومات دوره‌ها و ثبت‌نام با ما تماس بگیرید."
+}
+};
+function setLang(lang){
+document.querySelectorAll("[data-i]").forEach(el=>{
+let k=el.getAttribute("data-i");
+el.textContent=words[lang][k]||el.textContent;
+});
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="en"?"ltr":"rtl";
+}
+setLang("en");
+</script>
+</body>
+</html>
