@@ -142,7 +142,30 @@ footer{text-align:center;padding:25px;background:#0b1d2b;color:#bbb;border-top:1
 </section>
 
 <footer>
-<p>© 2027 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.</p>
+<p>© 2027 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.</p><section id="customer-form">
+<h2>Customer Request Form</h2>
+<form onsubmit="sendRequest(event)">
+<input id="customerName" placeholder="Your Name" required>
+<input id="customerPhone" placeholder="Your Phone" required>
+<select id="serviceType" required>
+<option value="">Select Service</option>
+<option>English Learning</option>
+<option>Translation</option>
+</select>
+<textarea id="customerMessage" placeholder="Your Message" required></textarea>
+<button class="btn" type="submit">Send Request on WhatsApp</button>
+</form>
+</section>
+<script>
+function sendRequest(e){
+e.preventDefault();
+const m="Name: "+customerName.value+
+"\nPhone: "+customerPhone.value+
+"\nService: "+serviceType.value+
+"\nMessage: "+customerMessage.value;
+window.open("https://wa.me/93703607465?text="+encodeURIComponent(m),"_blank");
+}
+</script>
 </footer>
 
 <script>
