@@ -1,80 +1,113 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZYVANTHERA GLOBAL GROUP - Online Education and Translation Services">
 <title>ZYVANTHERA GLOBAL GROUP</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f7f4;color:#17243a;line-height:1.7}
-header{background:#101c32;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:23px;font-weight:bold;letter-spacing:2px;color:#d9bd79}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#101c32,#263d5b);color:white}
-.hero h1{font-size:clamp(30px,5vw,52px);color:#e6ca87;margin-bottom:15px}
-.hero p{max-width:650px;margin:auto;font-size:18px}
-.btn{display:inline-block;margin-top:25px;padding:12px 25px;background:#d9bd79;color:#101c32;text-decoration:none;border-radius:5px;font-weight:bold}
-section{padding:55px 8%;text-align:center}
-h2{font-size:30px;margin-bottom:18px;color:#172b49}
-.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.card{background:white;padding:28px;border-radius:10px;box-shadow:0 4px 18px #00000012;flex:1;min-width:230px;max-width:350px}
-.card h3{color:#9b7836;margin-bottom:12px}
-.about{background:#edf0f3}
-.contact{background:#101c32;color:white}
-.contact h2{color:#e6ca87}
-footer{background:#091323;color:#bbb;text-align:center;padding:20px;font-size:13px}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f8f7f3;color:#17243b;line-height:1.7}
+header{background:#101b30;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:2px solid #c6a45e}
+.logo{font-size:24px;font-weight:bold;letter-spacing:2px;color:#e0c27d}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#fff;text-align:center}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e0c27d}
+select{padding:9px;border-radius:5px;border:1px solid #c6a45e;background:#17243b;color:white}
+.hero{min-height:480px;padding:100px 8%;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#101b30,#253b5a);color:white}
+.hero h1{font-size:clamp(30px,5vw,55px);color:#e0c27d;line-height:1.25;margin-bottom:22px}
+.hero p{font-size:18px;max-width:720px;margin:auto}
+.btn{display:inline-block;margin-top:28px;padding:13px 28px;background:#d8b96f;color:#101b30;border-radius:5px;text-decoration:none;font-weight:bold}
+.btn:hover{background:#f0d99e}
+section{padding:70px 8%;text-align:center}
+h2{font-size:32px;color:#172b49;margin-bottom:15px}
+.subtitle{color:#697386;max-width:650px;margin:0 auto}
+.cards{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:35px}
+.card{background:white;padding:30px 24px;border:1px solid #e7dfce;border-radius:9px;flex:1;min-width:230px;max-width:360px;box-shadow:0 8px 25px #15243b0b}
+.card .symbol{font-size:34px;color:#b18a42;margin-bottom:12px}
+.card h3{color:#a27d38;margin-bottom:12px}
+.about{background:#eeeff1}
+.contact{background:#101b30;color:white}
+.contact h2{color:#e0c27d}
+.contact p{color:#e2e5eb}
+footer{background:#091323;color:#c5c8ce;text-align:center;padding:25px;font-size:13px}
+footer span{color:#e0c27d}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:75px 20px}section{padding:50px 20px}}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">ZYVANTHERA</div>
+<div class="logo">ZYVANTHERA<small>GLOBAL GROUP</small></div>
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+<a href="#home" data-en="Home" data-ps="کور" data-fa="خانه">Home</a>
+<a href="#about" data-en="About Us" data-ps="زموږ په اړه" data-fa="درباره ما">About Us</a>
+<a href="#services" data-en="Services" data-ps="خدمتونه" data-fa="خدمات">Services</a>
+<a href="#contact" data-en="Contact" data-ps="اړیکه" data-fa="تماس">Contact</a>
+<select id="language" aria-label="Choose language" onchange="changeLanguage(this.value)">
+<option value="en">English</option>
+<option value="ps">پښتو</option>
+<option value="fa">دری</option>
+</select>
 </nav>
 </header>
 
 <div class="hero" id="home">
-<h1>ZYVANTHERA GLOBAL GROUP</h1>
-<p>Connecting Knowledge, Languages and Opportunities Across the World.</p>
-<a class="btn" href="#services">Explore Our Services</a>
+<div>
+<h1 data-en="Welcome to ZYVANTHERA GLOBAL GROUP" data-ps="ZYVANTHERA نړیوالې ډلې ته ښه راغلاست" data-fa="به گروه جهانی ZYVANTHERA خوش آمدید">Welcome to ZYVANTHERA GLOBAL GROUP</h1>
+<p data-en="Connecting Knowledge, Languages and Opportunities Across the World." data-ps="د نړۍ په کچه د پوهې، ژبو او فرصتونو نښلول." data-fa="پیوند دانش، زبان‌ها و فرصت‌ها در سراسر جهان.">Connecting Knowledge, Languages and Opportunities Across the World.</p>
+<a href="#services" class="btn" data-en="Explore Our Services" data-ps="زموږ خدمتونه وګورئ" data-fa="خدمات ما را ببینید">Explore Our Services</a>
+</div>
 </div>
 
-<section id="about" class="about">
-<h2>About Us</h2>
-<p>ZYVANTHERA GLOBAL GROUP is an emerging online service initiative focused on education, language translation and connecting people with knowledge and opportunities.</p>
+<section class="about" id="about">
+<h2 data-en="About Us" data-ps="زموږ په اړه" data-fa="درباره ما">About Us</h2>
+<p class="subtitle" data-en="ZYVANTHERA GLOBAL GROUP is an emerging online service initiative focused on education, language translation and creating opportunities through knowledge." data-ps="ZYVANTHERA GLOBAL GROUP یوه نوې نړیواله آنلاین خدمتي ډله ده چې پر زده‌کړو، ژباړې او د پوهې له لارې د فرصتونو پر رامنځته کولو تمرکز کوي." data-fa="ZYVANTHERA GLOBAL GROUP یک مجموعه نوپای خدمات آنلاین است که بر آموزش، ترجمه زبان و ایجاد فرصت‌ها از طریق دانش تمرکز دارد.">ZYVANTHERA GLOBAL GROUP is an emerging online service initiative focused on education, language translation and creating opportunities through knowledge.</p>
 </section>
 
 <section id="services">
-<h2>Our Services</h2>
+<h2 data-en="Our Services" data-ps="زموږ خدمتونه" data-fa="خدمات ما">Our Services</h2>
+<p class="subtitle" data-en="Knowledge and communication without borders." data-ps="له پولو پرته پوهه او اړیکې." data-fa="دانش و ارتباطات بدون مرز.">Knowledge and communication without borders.</p>
 <div class="cards">
 <div class="card">
-<h3>Online Education</h3>
-<p>Learn English from zero through simple and practical online lessons.</p>
+<div class="symbol">✦</div>
+<h3 data-en="Online Education" data-ps="آنلاین زده‌کړې" data-fa="آموزش آنلاین">Online Education</h3>
+<p data-en="Learn English from zero through simple and practical online lessons." data-ps="له صفر څخه انګلیسي د اسانه او عملي آنلاین درسونو له لارې زده کړئ." data-fa="زبان انگلیسی را از صفر با درس‌های ساده و کاربردی آنلاین بیاموزید.">Learn English from zero through simple and practical online lessons.</p>
 </div>
 <div class="card">
-<h3>Translation Services</h3>
-<p>Professional language support in Pashto, Dari and English.</p>
+<div class="symbol">✧</div>
+<h3 data-en="Translation Services" data-ps="د ژباړې خدمتونه" data-fa="خدمات ترجمه">Translation Services</h3>
+<p data-en="Language translation and communication support in Pashto, Dari and English." data-ps="په پښتو، دري او انګلیسي ژبو کې د ژباړې او اړیکو ملاتړ." data-fa="خدمات ترجمه و پشتیبانی زبانی به زبان‌های پشتو، دری و انگلیسی.">Language translation and communication support in Pashto, Dari and English.</p>
 </div>
 <div class="card">
-<h3>Language Learning</h3>
-<p>Build your communication skills and confidence for a global future.</p>
+<div class="symbol">✦</div>
+<h3 data-en="Language Learning" data-ps="د ژبو زده‌کړه" data-fa="یادگیری زبان">Language Learning</h3>
+<p data-en="Improve your communication skills and build confidence for a global future." data-ps="د اړیکو مهارتونه پیاوړي او د نړیوال راتلونکي لپاره پر ځان باور زیات کړئ." data-fa="مهارت‌های ارتباطی خود را تقویت کرده و برای آینده جهانی اعتماد به نفس بسازید.">Improve your communication skills and build confidence for a global future.</p>
 </div>
 </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>Contact Us</h2>
-<p>For information and service inquiries, contact us on WhatsApp.</p>
-<a class="btn" href="https://wa.me/93703607465" target="_blank">Contact on WhatsApp</a>
+<h2 data-en="Contact Us" data-ps="له موږ سره اړیکه ونیسئ" data-fa="با ما تماس بگیرید">Contact Us</h2>
+<p data-en="For information and service inquiries, contact us on WhatsApp." data-ps="د معلوماتو او خدمتونو لپاره زموږ له واټساپ سره اړیکه ونیسئ." data-fa="برای معلومات و درخواست خدمات، از طریق واتساپ با ما تماس بگیرید.">For information and service inquiries, contact us on WhatsApp.</p>
+<a class="btn" href="https://wa.me/93703607465" target="_blank" rel="noopener" data-en="Contact on WhatsApp" data-ps="په واټساپ اړیکه" data-fa="تماس از طریق واتساپ">Contact on WhatsApp</a>
 </section>
 
 <footer>
-© 2026 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.
+<p>© 2027 <span>ZYVANTHERA GLOBAL GROUP</span></p>
+<p data-en="All Rights Reserved." data-ps="ټول حقوق خوندي دي." data-fa="تمام حقوق محفوظ است.">All Rights Reserved.</p>
 </footer>
+
+<script>
+function changeLanguage(lang){
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="en"?"ltr":"rtl";
+document.querySelectorAll("[data-"+lang+"]").forEach(function(el){
+el.textContent=el.getAttribute("data-"+lang);
+});
+}
+</script>
 </body>
 </html>
