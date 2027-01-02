@@ -1,332 +1,440 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZYVANTHERA GLOBAL GROUP</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZYVANTHERA GLOBAL GROUP — Online Education, Translation and Language Learning.">
+  <title>ZYVANTHERA GLOBAL GROUP</title>
 
-<style>
-* { box-sizing: border-box; }
+  <style>
+    :root {
+      --navy: #071522;
+      --navy-light: #10283b;
+      --gold: #d6b15c;
+      --white: #ffffff;
+      --muted: #bdc8d2;
+      --card: #102437;
+    }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #071522;
-  color: white;
-  line-height: 1.7;
-}
+    * { box-sizing: border-box; }
 
-header {
-  text-align: center;
-  padding: 35px 15px;
-  background: #0b1d2b;
-  border-bottom: 2px solid #c9a34a;
-}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.7;
+    }
 
-.logo {
-  width: 170px;
-  max-width: 70%;
-  display: block;
-  margin: 0 auto 15px;
-}
+    a { color: inherit; text-decoration: none; }
 
-h1 { color: #d8b45b; letter-spacing: 2px; }
-h2, h3 { color: #e0bd66; }
+    header {
+      background: #091b2a;
+      border-bottom: 1px solid rgba(214,177,92,.35);
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
 
-nav {
-  padding: 15px;
-  text-align: center;
-  background: #102638;
-}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
 
-nav a {
-  color: #e2c16b;
-  text-decoration: none;
-  margin: 8px;
-  font-weight: bold;
-}
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 20px;
+    }
 
-select {
-  padding: 10px;
-  background: #102638;
-  color: white;
-  border: 1px solid #c9a34a;
-  border-radius: 5px;
-}
+    .brand-name {
+      color: var(--gold);
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
 
-section {
-  max-width: 950px;
-  margin: auto;
-  padding: 40px 20px;
-  text-align: center;
-}
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
 
-.services {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  justify-content: center;
-}
+    nav a { color: #e7edf2; }
+    nav a:hover { color: var(--gold); }
 
-.service {
-  background: #102638;
-  border: 1px solid #92743b;
-  border-radius: 10px;
-  padding: 22px;
-  width: 260px;
-}
+    select, input, textarea {
+      font: inherit;
+    }
 
-.btn {
-  display: inline-block;
-  background: #c9a34a;
-  color: #071522;
-  padding: 12px 25px;
-  border: 0;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
-  cursor: pointer;
-  margin-top: 15px;
-}
+    #language {
+      background: var(--navy-light);
+      color: white;
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px;
+    }
 
-#customer-form {
-  background: #102638;
-  border: 1px solid #c9a34a;
-  border-radius: 12px;
-  margin: 30px auto;
-}
+    .hero {
+      text-align: center;
+      padding: 95px 20px 85px;
+      background:
+        radial-gradient(ellipse at top, #18344b 0%, var(--navy) 68%);
+    }
 
-#customer-form form {
-  max-width: 550px;
-  margin: auto;
-}
+    .hero h1 {
+      color: var(--gold);
+      font-size: clamp(30px, 5vw, 52px);
+      line-height: 1.2;
+      margin: 0 0 18px;
+    }
 
-#customer-form input,
-#customer-form select,
-#customer-form textarea {
-  width: 100%;
-  padding: 13px;
-  margin: 8px 0;
-  border: 1px solid #c9a34a;
-  border-radius: 6px;
-  font-size: 15px;
-}
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 18px;
+    }
 
-#customer-form textarea {
-  min-height: 110px;
-}
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #101820;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin: 6px;
+    }
 
-footer {
-  text-align: center;
-  padding: 25px;
-  background: #0b1d2b;
-  color: #bbb;
-  border-top: 1px solid #92743b;
-}
-</style>
+    .button:hover { background: #efd18a; }
+
+    section {
+      padding: 65px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--gold);
+      font-size: 30px;
+      margin: 0 0 28px;
+    }
+
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: var(--card);
+      border: 1px solid rgba(214,177,92,.3);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .service-card h3 { color: var(--gold); }
+
+    .service-card p { color: var(--muted); }
+
+    .contact-box {
+      max-width: 650px;
+      margin: auto;
+      background: var(--card);
+      border: 1px solid rgba(214,177,92,.35);
+      border-radius: 12px;
+      padding: 28px;
+    }
+
+    label {
+      display: block;
+      margin: 13px 0 5px;
+      color: var(--gold);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #526474;
+      border-radius: 6px;
+      background: #f7f9fb;
+      color: #17212b;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+      font: inherit;
+    }
+
+    .submit-button {
+      width: 100%;
+      margin-top: 18px;
+      background: var(--gold);
+      color: #101820;
+      padding: 13px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .submit-button:hover { background: #efd18a; }
+
+    .contact-info {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 22px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: #091b2a;
+      color: var(--muted);
+      border-top: 1px solid rgba(214,177,92,.3);
+    }
+
+    body[dir="rtl"] {
+      font-family: Tahoma, Arial, sans-serif;
+    }
+
+    body[dir="rtl"] nav {
+      direction: rtl;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav { justify-content: center; gap: 14px; }
+
+      .hero { padding: 65px 18px; }
+
+      section { padding: 48px 6%; }
+    }
+  </style>
 </head>
 
 <body>
+  <header>
+    <div class="brand">
+      <div class="brand-mark">Z</div>
+      <div class="brand-name">ZYVANTHERA<br>GLOBAL GROUP</div>
+    </div>
 
-<header>
-<img class="logo" src="./zyvanthera-logo-header.png" alt="ZYVANTHERA Logo">
-<h1>ZYVANTHERA GLOBAL GROUP</h1>
-<p id="tagline">Building Knowledge, Connecting the World</p>
+    <nav>
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
 
-<select id="language" onchange="changeLanguage()">
-<option value="en">English</option>
-<option value="ps">پښتو</option>
-<option value="fa">دری</option>
-</select>
-</header>
+      <select id="language" aria-label="Select language" onchange="changeLanguage()">
+        <option value="en">English</option>
+        <option value="ps">پښتو</option>
+        <option value="fa">دری</option>
+      </select>
+    </nav>
+  </header>
 
-<nav>
-<a href="#home" id="navhome">Home</a>
-<a href="#about" id="navabout">About Us</a>
-<a href="#services" id="navservices">Services</a>
-<a href="#contact" id="navcontact">Contact</a>
-</nav>
+  <main>
+    <section class="hero" id="home">
+      <h1 data-i18n="heroTitle">Welcome to ZYVANTHERA GLOBAL GROUP</h1>
+      <p data-i18n="heroText">
+        Connecting people with knowledge, language and opportunity.
+        Professional online education and translation services.
+      </p>
+      <a class="button" href="#services" data-i18n="explore">Explore Services</a>
+      <a class="button" href="#contact" data-i18n="contactUs">Contact Us</a>
+    </section>
 
-<section id="home">
-<h2 id="welcome">Welcome to ZYVANTHERA</h2>
-<p id="intro">Your trusted partner in online education, language learning and translation services.</p>
-<a class="btn" href="#services" id="explore">Explore Our Services</a>
-</section>
+    <section id="about">
+      <h2 class="section-title" data-i18n="aboutTitle">About Us</h2>
+      <p class="about" data-i18n="aboutText">
+        ZYVANTHERA GLOBAL GROUP is an online-focused service initiative
+        connecting Afghanistan and international customers through
+        education, translation and language learning.
+      </p>
+    </section>
 
-<section id="about">
-<h2 id="abouttitle">About Us</h2>
-<p id="abouttext">ZYVANTHERA GLOBAL GROUP is an online service brand focused on education, communication and connecting people through languages and knowledge.</p>
-</section>
+    <section id="services">
+      <h2 class="section-title" data-i18n="servicesTitle">Our Services</h2>
 
-<section id="services">
-<h2 id="servicestitle">Our Services</h2>
-<div class="services">
-<div class="service">
-<h3 id="s1">Online Education</h3>
-<p id="d1">Beginner English courses and practical learning.</p>
-</div>
-<div class="service">
-<h3 id="s2">Translation Services</h3>
-<p id="d2">Pashto, Dari and English translation services.</p>
-</div>
-<div class="service">
-<h3 id="s3">Language Learning</h3>
-<p id="d3">Build your language skills with us.</p>
-</div>
-</div>
-</section>
+      <div class="services">
+        <article class="service-card">
+          <h3 data-i18n="service1Title">Online Education</h3>
+          <p data-i18n="service1Text">
+            Accessible online learning for students and learners.
+          </p>
+        </article>
 
-<section id="customer-form">
-<h2 id="formtitle">Customer Request Form</h2>
-<p id="formintro">Send us your service request.</p>
+        <article class="service-card">
+          <h3 data-i18n="service2Title">Translation Services</h3>
+          <p data-i18n="service2Text">
+            Translation support in Pashto, Dari and English.
+          </p>
+        </article>
 
-<form onsubmit="sendRequest(event)">
-<input id="customerName" type="text" required placeholder="Your Full Name">
-<input id="customerPhone" type="tel" required placeholder="Your WhatsApp Number">
+        <article class="service-card">
+          <h3 data-i18n="service3Title">English from Zero</h3>
+          <p data-i18n="service3Text">
+            Beginner-friendly English lessons for new learners.
+          </p>
+        </article>
+      </div>
+    </section>
 
-<select id="serviceType" required>
-<option value="" id="optiondefault">Select a Service</option>
-<option value="English Learning" id="optionenglish">English Learning</option>
-<option value="Translation" id="optiontranslation">Translation</option>
-<option value="Other Services" id="optionother">Other Services</option>
-</select>
+    <section id="contact">
+      <h2 class="section-title" data-i18n="contactTitle">Contact Us</h2>
 
-<textarea id="customerMessage" required placeholder="Write your message"></textarea>
+      <div class="contact-box">
+        <form onsubmit="sendWhatsApp(event)">
+          <label for="customerName" data-i18n="nameLabel">Your Name</label>
+          <input id="customerName" type="text" required>
 
-<button class="btn" type="submit" id="sendbutton">Send Request on WhatsApp</button>
-</form>
-</section>
+          <label for="customerNumber" data-i18n="numberLabel">Your WhatsApp Number</label>
+          <input id="customerNumber" type="tel" required>
 
-<section id="contact">
-<h2 id="contacttitle">Contact Us</h2>
-<p id="contacttext">For information and services, contact us on WhatsApp.</p>
-<a class="btn" href="https://wa.me/93703607465" target="_blank">WhatsApp</a>
-</section>
+          <label for="service" data-i18n="serviceLabel">Select a Service</label>
+          <select id="service" required>
+            <option value="Online Education">Online Education</option>
+            <option value="Translation Services">Translation Services</option>
+            <option value="English from Zero">English from Zero</option>
+          </select>
 
-<footer>
-<p>© 2027 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.</p>
-</footer>
+          <label for="message" data-i18n="messageLabel">Your Message</label>
+          <textarea id="message" required></textarea>
 
-<script>
-function sendRequest(event) {
-  event.preventDefault();
+          <button class="submit-button" type="submit" data-i18n="sendButton">
+            Send Request on WhatsApp
+          </button>
+        </form>
 
-  const name = document.getElementById("customerName").value;
-  const phone = document.getElementById("customerPhone").value;
-  const service = document.getElementById("serviceType").value;
-  const message = document.getElementById("customerMessage").value;
+        <div class="contact-info">
+          <p data-i18n="directContact">You can also contact us directly:</p>
+          <a class="button" href="https://wa.me/93703607465" target="_blank" rel="noopener">
+            WhatsApp: +93 703 607 465
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  const text =
-    "New Customer Request\n" +
-    "Name: " + name + "\n" +
-    "Phone: " + phone + "\n" +
-    "Service: " + service + "\n" +
-    "Message: " + message;
+  <footer>
+    © <span id="year"></span> ZYVANTHERA GLOBAL GROUP.
+    <span data-i18n="rights">All rights reserved.</span>
+  </footer>
 
-  const url = "https://wa.me/93703607465?text=" +
-    encodeURIComponent(text);
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-  window.open(url, "_blank");
-}
+    const translations = {
+      en: {
+        navHome:"Home", navAbout:"About", navServices:"Services", navContact:"Contact",
+        heroTitle:"Welcome to ZYVANTHERA GLOBAL GROUP",
+        heroText:"Connecting people with knowledge, language and opportunity. Professional online education and translation services.",
+        explore:"Explore Services", contactUs:"Contact Us",
+        aboutTitle:"About Us",
+        aboutText:"ZYVANTHERA GLOBAL GROUP is an online-focused service initiative connecting Afghanistan and international customers through education, translation and language learning.",
+        servicesTitle:"Our Services",
+        service1Title:"Online Education", service1Text:"Accessible online learning for students and learners.",
+        service2Title:"Translation Services", service2Text:"Translation support in Pashto, Dari and English.",
+        service3Title:"English from Zero", service3Text:"Beginner-friendly English lessons for new learners.",
+        contactTitle:"Contact Us", nameLabel:"Your Name",
+        numberLabel:"Your WhatsApp Number", serviceLabel:"Select a Service",
+        messageLabel:"Your Message", sendButton:"Send Request on WhatsApp",
+        directContact:"You can also contact us directly:", rights:"All rights reserved."
+      },
+      ps: {
+        navHome:"کور", navAbout:"زموږ په اړه", navServices:"خدمتونه", navContact:"اړیکه",
+        heroTitle:"ZYVANTHERA GLOBAL GROUP ته ښه راغلاست",
+        heroText:"د پوهې، ژبې او فرصتونو له لارې د خلکو نښلول. د آنلاین زده‌کړو او ژباړې مسلکي خدمتونه.",
+        explore:"زموږ خدمتونه", contactUs:"اړیکه ونیسئ",
+        aboutTitle:"زموږ په اړه",
+        aboutText:"ZYVANTHERA GLOBAL GROUP د آنلاین خدمتونو یوه هڅه ده چې د زده‌کړو، ژباړې او ژبې زده‌کړې له لارې افغانستان او نړیوال پېرودونکي سره نښلوي.",
+        servicesTitle:"زموږ خدمتونه",
+        service1Title:"آنلاین زده‌کړې", service1Text:"د زده‌کوونکو لپاره اسانه او د لاسرسي وړ آنلاین زده‌کړې.",
+        service2Title:"د ژباړې خدمتونه", service2Text:"په پښتو، دري او انګلیسي ژبو کې د ژباړې خدمتونه.",
+        service3Title:"له صفر څخه انګلیسي", service3Text:"د نويو زده‌کوونکو لپاره د انګلیسي ژبې لومړني درسونه.",
+        contactTitle:"اړیکه ونیسئ", nameLabel:"ستاسو نوم",
+        numberLabel:"ستاسو د واتساپ شمېره", serviceLabel:"خدمت وټاکئ",
+        messageLabel:"ستاسو پیغام", sendButton:"غوښتنه په واتساپ کې واستوئ",
+        directContact:"مستقیمه اړیکه هم نیولی شئ:", rights:"ټول حقونه خوندي دي."
+      },
+      fa: {
+        navHome:"خانه", navAbout:"درباره ما", navServices:"خدمات", navContact:"تماس",
+        heroTitle:"به ZYVANTHERA GLOBAL GROUP خوش آمدید",
+        heroText:"پیوند دادن مردم با دانش، زبان و فرصت‌ها. خدمات مسلکی آموزش آنلاین و ترجمه.",
+        explore:"مشاهده خدمات", contactUs:"تماس با ما",
+        aboutTitle:"درباره ما",
+        aboutText:"ZYVANTHERA GLOBAL GROUP یک ابتکار خدمات آنلاین است که افغانستان و مشتریان بین‌المللی را از طریق آموزش، ترجمه و یادگیری زبان به هم وصل می‌کند.",
+        servicesTitle:"خدمات ما",
+        service1Title:"آموزش آنلاین", service1Text:"آموزش آنلاین قابل دسترس برای شاگردان و فراگیران.",
+        service2Title:"خدمات ترجمه", service2Text:"خدمات ترجمه به زبان‌های پشتو، دری و انگلیسی.",
+        service3Title:"آموزش انگلیسی از صفر", service3Text:"درس‌های ابتدایی زبان انگلیسی برای نوآموزان.",
+        contactTitle:"تماس با ما", nameLabel:"نام شما",
+        numberLabel:"شماره واتساپ شما", serviceLabel:"یک خدمت انتخاب کنید",
+        messageLabel:"پیام شما", sendButton:"ارسال درخواست در واتساپ",
+        directContact:"همچنان می‌توانید مستقیم تماس بگیرید:", rights:"تمام حقوق محفوظ است."
+      }
+    };
 
-const translations = {
-en: {
-tagline:"Building Knowledge, Connecting the World",
-navhome:"Home",navabout:"About Us",navservices:"Services",navcontact:"Contact",
-welcome:"Welcome to ZYVANTHERA",
-intro:"Your trusted partner in online education, language learning and translation services.",
-explore:"Explore Our Services",
-abouttitle:"About Us",
-abouttext:"ZYVANTHERA GLOBAL GROUP is an online service brand focused on education, communication and connecting people through languages and knowledge.",
-servicestitle:"Our Services",
-s1:"Online Education",d1:"Beginner English courses and practical learning.",
-s2:"Translation Services",d2:"Pashto, Dari and English translation services.",
-s3:"Language Learning",d3:"Build your language skills with us.",
-formtitle:"Customer Request Form",
-formintro:"Send us your service request.",
-name:"Your Full Name",phone:"Your WhatsApp Number",
-message:"Write your message",
-default:"Select a Service",english:"English Learning",
-translation:"Translation",other:"Other Services",
-send:"Send Request on WhatsApp",
-contacttitle:"Contact Us",
-contacttext:"For information and services, contact us on WhatsApp."
-},
-ps: {
-tagline:"د پوهې پراختیا او د نړۍ نښلول",
-navhome:"کور",navabout:"زموږ په اړه",navservices:"خدمتونه",navcontact:"اړیکه",
-welcome:"ZYVANTHERA ته ښه راغلاست",
-intro:"د آنلاین زده‌کړو، ژبو زده‌کړې او ژباړې په برخه کې ستاسو باوري ملګری.",
-explore:"زموږ خدمتونه وګورئ",
-abouttitle:"زموږ په اړه",
-abouttext:"ZYVANTHERA GLOBAL GROUP یو آنلاین خدمت‌رسوونکی برانډ دی چې پر زده‌کړو، اړیکو او ژبو تمرکز کوي.",
-servicestitle:"زموږ خدمتونه",
-s1:"آنلاین زده‌کړې",d1:"له صفر څخه د انګلیسي زده‌کړې او عملي تمرینونه.",
-s2:"د ژباړې خدمتونه",d2:"له پښتو، دري او انګلیسي ژبو ژباړې.",
-s3:"د ژبو زده‌کړه",d3:"له موږ سره خپلې ژبنۍ وړتیاوې پیاوړې کړئ.",
-formtitle:"د مشتریانو د غوښتنې فورمه",
-formintro:"خپله غوښتنه موږ ته راولېږئ.",
-name:"ستاسو بشپړ نوم",phone:"ستاسو د واټساپ شمېره",
-message:"خپل پیغام ولیکئ",
-default:"خدمت انتخاب کړئ",english:"د انګلیسي زده‌کړه",
-translation:"ژباړه",other:"نور خدمتونه",
-send:"غوښتنه په واټساپ واستوئ",
-contacttitle:"موږ سره اړیکه",
-contacttext:"د معلوماتو او خدمتونو لپاره په واټساپ اړیکه ونیسئ."
-},
-fa: {
-tagline:"گسترش دانش و پیوند جهان",
-navhome:"خانه",navabout:"درباره ما",navservices:"خدمات",navcontact:"تماس",
-welcome:"به ZYVANTHERA خوش آمدید",
-intro:"همراه قابل اعتماد شما در آموزش آنلاین، یادگیری زبان و خدمات ترجمه.",
-explore:"مشاهده خدمات ما",
-abouttitle:"درباره ما",
-abouttext:"ZYVANTHERA GLOBAL GROUP یک برند خدمات آنلاین است که بر آموزش، ارتباطات و زبان تمرکز دارد.",
-servicestitle:"خدمات ما",
-s1:"آموزش آنلاین",d1:"دوره‌های ابتدایی زبان انگلیسی و آموزش عملی.",
-s2:"خدمات ترجمه",d2:"ترجمه به زبان‌های پشتو، دری و انگلیسی.",
-s3:"یادگیری زبان",d3:"مهارت‌های زبانی خود را با ما تقویت کنید.",
-formtitle:"فورم درخواست مشتری",
-formintro:"درخواست خدمات خود را برای ما بفرستید.",
-name:"نام مکمل شما",phone:"شماره واتساپ شما",
-message:"پیام خود را بنویسید",
-default:"یک خدمت انتخاب کنید",english:"آموزش انگلیسی",
-translation:"ترجمه",other:"خدمات دیگر",
-send:"ارسال درخواست از طریق واتساپ",
-contacttitle:"تماس با ما",
-contacttext:"برای معلومات و خدمات از طریق واتساپ با ما تماس بگیرید."
-}
-};
+    function changeLanguage() {
+      const lang = document.getElementById("language").value;
+      const words = translations[lang];
 
-function changeLanguage() {
-  const lang = document.getElementById("language").value;
-  const t = translations[lang];
+      document.documentElement.lang = lang;
+      document.body.dir = lang === "en" ? "ltr" : "rtl";
 
-  const ids = [
-    "tagline","navhome","navabout","navservices","navcontact",
-    "welcome","intro","explore","abouttitle","abouttext",
-    "servicestitle","s1","d1","s2","d2","s3","d3",
-    "formtitle","formintro","contacttitle","contacttext"
-  ];
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.getAttribute("data-i18n");
+        if (words[key]) element.textContent = words[key];
+      });
+    }
 
-  ids.forEach(id => {
-    document.getElementById(id).textContent = t[id];
-  });
+    function sendWhatsApp(event) {
+      event.preventDefault();
 
-  document.getElementById("customerName").placeholder = t.name;
-  document.getElementById("customerPhone").placeholder = t.phone;
-  document.getElementById("customerMessage").placeholder = t.message;
-  document.getElementById("optiondefault").textContent = t.default;
-  document.getElementById("optionenglish").textContent = t.english;
-  document.getElementById("optiontranslation").textContent = t.translation;
-  document.getElementById("optionother").textContent = t.other;
-  document.getElementById("sendbutton").textContent = t.send;
+      const name = document.getElementById("customerName").value.trim();
+      const number = document.getElementById("customerNumber").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
 
-  document.documentElement.lang = lang;
-  document.body.dir = lang === "en" ? "ltr" : "rtl";
-}
-</script>
+      const text =
+        "New customer request — ZYVANTHERA GLOBAL GROUP\n" +
+        "Name: " + name + "\n" +
+        "Customer WhatsApp: " + number + "\n" +
+        "Service: " + service + "\n" +
+        "Message: " + message;
 
+      const url = "https://wa.me/93703607465?text=" + encodeURIComponent(text);
+      window.open(url, "_blank", "noopener");
+    }
+  </script>
 </body>
 </html>
