@@ -59,6 +59,29 @@ const text="New Customer Request%0A"+
 
 window.open("https://wa.me/93703607465?text="+text,"_blank");
 }
+</script><section id="customer-form">
+<h2>Customer Request Form</h2>
+<form onsubmit="sendRequest(event)">
+<input id="customerName" placeholder="Your Name" required>
+<input id="customerPhone" placeholder="Your WhatsApp Number" required>
+<select id="serviceType" required>
+<option value="">Select Service</option>
+<option>English Learning</option>
+<option>Translation</option>
+</select>
+<textarea id="customerMessage" placeholder="Your Message" required></textarea>
+<button class="btn" type="submit">Send Request</button>
+</form>
+</section>
+<script>
+function sendRequest(e){
+e.preventDefault();
+let m="Name: "+document.getElementById("customerName").value+
+"\nPhone: "+document.getElementById("customerPhone").value+
+"\nService: "+document.getElementById("serviceType").value+
+"\nMessage: "+document.getElementById("customerMessage").value;
+window.open("https://wa.me/93703607465?text="+encodeURIComponent(m),"_blank");
+}
 </script>
 footer{text-align:center;padding:25px;background:#0b1d2b;color:#bbb;border-top:1px solid #92743b}
 </style>
