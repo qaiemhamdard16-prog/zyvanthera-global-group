@@ -7,82 +7,165 @@
 <title>ZYVANTHERA GLOBAL GROUP</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f7f4;color:#17243a;line-height:1.7}
+body{font-family:Arial,sans-serif;background:#f7f7f4;color:#17243a;line-height:1.8}
 header{background:#101c32;padding:18px 7%;text-align:center}
 .logo{width:min(100%,650px);height:auto;display:block;margin:auto}
-nav{padding:15px;background:#172b49;text-align:center}
-nav a{color:#fff;text-decoration:none;margin:0 12px;font-size:14px}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#101c32,#263d5b);color:white}
-.hero h1{font-size:clamp(28px,5vw,48px);color:#e6ca87}
+.languages{background:#172b49;text-align:center;padding:14px}
+.languages button{background:#d9bd79;color:#101c32;border:0;padding:9px 18px;margin:4px;border-radius:5px;cursor:pointer;font-weight:bold}
+.languages button:hover{background:white}
+nav{padding:15px;background:#203653;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(135deg,#101c32,#263d5b);color:white}
+.hero h1{font-size:clamp(27px,5vw,46px);color:#e6ca87}
 .hero p{max-width:700px;margin:15px auto}
 .btn{display:inline-block;margin-top:22px;padding:12px 25px;background:#d9bd79;color:#101c32;text-decoration:none;border-radius:5px;font-weight:bold}
-section{padding:55px 8%;text-align:center}
-h2{font-size:29px;margin-bottom:18px;color:#172b49}
-.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+section{padding:50px 8%;text-align:center}
+h2{font-size:28px;margin-bottom:18px;color:#172b49}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:25px}
 .card{background:white;padding:25px;border-radius:10px;box-shadow:0 4px 18px #00000012;flex:1;min-width:220px;max-width:340px}
 .card h3{color:#9b7836;margin-bottom:10px}
 .about{background:#edf0f3}
-.divisions{background:#fff}
+.divisions{background:white}
 .contact{background:#101c32;color:white}
 .contact h2{color:#e6ca87}
 footer{background:#091323;color:#bbb;text-align:center;padding:22px;font-size:13px}
+body.rtl{direction:rtl}
+body.rtl nav a{display:inline-block}
+@media(max-width:600px){nav a{display:inline-block;margin:5px;font-size:13px}section{padding:38px 5%}}
 </style>
 </head>
 <body>
-
 <header>
 <img class="logo" src="zyvanthera-logo-header.png" alt="ZYVANTHERA GLOBAL GROUP Logo">
 </header>
 
+<div class="languages">
+<button onclick="setLanguage('en')">English</button>
+<button onclick="setLanguage('ps')">پښتو</button>
+<button onclick="setLanguage('fa')">دری</button>
+</div>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#divisions">Our Divisions</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+<a href="#home" data-i="home">Home</a>
+<a href="#about" data-i="about">About Us</a>
+<a href="#divisions" data-i="divisions">Our Divisions</a>
+<a href="#services" data-i="services">Services</a>
+<a href="#contact" data-i="contact">Contact</a>
 </nav>
 
 <div class="hero" id="home">
 <h1>ZYVANTHERA GLOBAL GROUP</h1>
 <p><strong>Innovating Today, Empowering Tomorrow</strong></p>
-<p>Connecting Knowledge, Languages and Opportunities Across the World.</p>
-<a class="btn" href="#services">Explore Our Services</a>
+<p data-i="intro">Connecting Knowledge, Languages and Opportunities Across the World.</p>
+<a class="btn" href="#services" data-i="explore">Explore Our Services</a>
 </div>
 
 <section id="about" class="about">
-<h2>About Us</h2>
-<p>ZYVANTHERA GLOBAL GROUP is an international-oriented digital services initiative focused on education, translation, technology, artificial intelligence and business development.</p>
+<h2 data-i="aboutTitle">About Us</h2>
+<p data-i="aboutText">ZYVANTHERA GLOBAL GROUP is an international-oriented digital services initiative focused on education, translation, technology, artificial intelligence and business development.</p>
 </section>
 
 <section id="divisions" class="divisions">
-<h2>Our Business Divisions</h2>
+<h2 data-i="divisionTitle">Our Business Divisions</h2>
 <div class="cards">
-<div class="card"><h3>ZYVANTHERA AI</h3><p>Artificial intelligence and smart digital solutions.</p></div>
-<div class="card"><h3>ZYVANTHERA TECH</h3><p>Technology services and digital innovation.</p></div>
-<div class="card"><h3>ZYVANTHERA BUSINESS</h3><p>Business development and global opportunities.</p></div>
-<div class="card"><h3>ZYVANTHERA ACADEMY</h3><p>Online education and practical learning.</p></div>
-<div class="card"><h3>ZYVANTHERA TRANSLATION</h3><p>Pashto, Dari and English translation services.</p></div>
+<div class="card"><h3>ZYVANTHERA AI</h3><p data-i="ai">Artificial intelligence and smart digital solutions.</p></div>
+<div class="card"><h3>ZYVANTHERA TECH</h3><p data-i="tech">Technology services and digital innovation.</p></div>
+<div class="card"><h3>ZYVANTHERA BUSINESS</h3><p data-i="business">Business development and global opportunities.</p></div>
+<div class="card"><h3>ZYVANTHERA ACADEMY</h3><p data-i="academy">Online education and practical learning.</p></div>
+<div class="card"><h3>ZYVANTHERA TRANSLATION</h3><p data-i="translation">Pashto, Dari and English translation services.</p></div>
 </div>
 </section>
 
 <section id="services">
-<h2>Our Services</h2>
+<h2 data-i="serviceTitle">Our Services</h2>
 <div class="cards">
-<div class="card"><h3>Online Education</h3><p>Learn English from zero through simple and practical online lessons.</p></div>
-<div class="card"><h3>Translation Services</h3><p>Language support in Pashto, Dari and English.</p></div>
-<div class="card"><h3>Global Solutions</h3><p>Business support, consulting and digital services.</p></div>
+<div class="card"><h3 data-i="education">Online Education</h3><p data-i="educationText">Learn English from zero through simple and practical online lessons.</p></div>
+<div class="card"><h3 data-i="translationTitle">Translation Services</h3><p data-i="translationText">Language support in Pashto, Dari and English.</p></div>
+<div class="card"><h3 data-i="global">Global Solutions</h3><p data-i="globalText">Business support, consulting and digital services.</p></div>
 </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>Contact Us</h2>
-<p>For information and service inquiries, contact us on WhatsApp.</p>
-<a class="btn" href="https://wa.me/93703607465" target="_blank">Contact on WhatsApp</a>
+<h2 data-i="contactTitle">Contact Us</h2>
+<p data-i="contactText">For information and service inquiries, contact us on WhatsApp.</p>
+<a class="btn" href="https://wa.me/93703607465" target="_blank" data-i="whatsapp">Contact on WhatsApp</a>
 </section>
 
-<footer>
-© 2027 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.
-</footer>
+<footer>© 2027 ZYVANTHERA GLOBAL GROUP. All Rights Reserved.</footer>
 
+<script>
+const translations={
+en:{
+home:"Home",about:"About Us",divisions:"Our Divisions",services:"Services",contact:"Contact",
+intro:"Connecting Knowledge, Languages and Opportunities Across the World.",
+explore:"Explore Our Services",aboutTitle:"About Us",
+aboutText:"ZYVANTHERA GLOBAL GROUP is an international-oriented digital services initiative focused on education, translation, technology, artificial intelligence and business development.",
+divisionTitle:"Our Business Divisions",
+ai:"Artificial intelligence and smart digital solutions.",
+tech:"Technology services and digital innovation.",
+business:"Business development and global opportunities.",
+academy:"Online education and practical learning.",
+translation:"Pashto, Dari and English translation services.",
+serviceTitle:"Our Services",education:"Online Education",
+educationText:"Learn English from zero through simple and practical online lessons.",
+translationTitle:"Translation Services",
+translationText:"Language support in Pashto, Dari and English.",
+global:"Global Solutions",globalText:"Business support, consulting and digital services.",
+contactTitle:"Contact Us",
+contactText:"For information and service inquiries, contact us on WhatsApp.",
+whatsapp:"Contact on WhatsApp"
+},
+ps:{
+home:"کور",about:"زموږ په اړه",divisions:"زموږ څانګې",services:"خدمات",contact:"اړیکه",
+intro:"د پوهې، ژبو او فرصتونو نښلول د نړۍ په کچه.",
+explore:"زموږ خدمات وګورئ",aboutTitle:"زموږ په اړه",
+aboutText:"ZYVANTHERA GLOBAL GROUP یو نړیوال‌محور ډیجیټلي خدمتونو نوښت دی چې پر زده‌کړو، ژباړې، ټکنالوژۍ، مصنوعي ځیرکتیا او سوداګریز پرمختګ تمرکز کوي.",
+divisionTitle:"زموږ سوداګریزې څانګې",
+ai:"د مصنوعي ځیرکتیا او هوښیار ډیجیټلي حل‌لارو خدمتونه.",
+tech:"ټکنالوژیکي خدمتونه او ډیجیټلي نوښت.",
+business:"سوداګریز پرمختګ او نړیوال فرصتونه.",
+academy:"آنلاین زده‌کړې او عملي روزنه.",
+translation:"د پښتو، دري او انګلیسي ژباړې خدمتونه.",
+serviceTitle:"زموږ خدمات",education:"آنلاین زده‌کړې",
+educationText:"د ساده او عملي آنلاین درسونو له لارې انګلیسي له صفره زده کړئ.",
+translationTitle:"د ژباړې خدمات",
+translationText:"په پښتو، دري او انګلیسي ژبو کې ژبني خدمتونه.",
+global:"نړیوال حل‌لارې",globalText:"سوداګریز ملاتړ، مشورې او ډیجیټلي خدمتونه.",
+contactTitle:"له موږ سره اړیکه",
+contactText:"د معلوماتو او خدماتو لپاره له موږ سره په WhatsApp اړیکه ونیسئ.",
+whatsapp:"په WhatsApp اړیکه"
+},
+fa:{
+home:"خانه",about:"درباره ما",divisions:"بخش‌های ما",services:"خدمات",contact:"تماس",
+intro:"پیوند دانش، زبان‌ها و فرصت‌ها در سراسر جهان.",
+explore:"مشاهده خدمات ما",aboutTitle:"درباره ما",
+aboutText:"ZYVANTHERA GLOBAL GROUP یک ابتکار خدمات دیجیتالی با دیدگاه بین‌المللی است که بر آموزش، ترجمه، تکنالوژی، هوش مصنوعی و توسعه تجارت تمرکز دارد.",
+divisionTitle:"بخش‌های تجارتی ما",
+ai:"خدمات هوش مصنوعی و راه‌حل‌های هوشمند دیجیتالی.",
+tech:"خدمات تکنالوژی و نوآوری دیجیتالی.",
+business:"توسعه تجارت و فرصت‌های جهانی.",
+academy:"آموزش آنلاین و یادگیری عملی.",
+translation:"خدمات ترجمه به زبان‌های پشتو، دری و انگلیسی.",
+serviceTitle:"خدمات ما",education:"آموزش آنلاین",
+educationText:"زبان انگلیسی را از صفر با درس‌های ساده و عملی آنلاین بیاموزید.",
+translationTitle:"خدمات ترجمه",
+translationText:"خدمات زبانی به زبان‌های پشتو، دری و انگلیسی.",
+global:"راه‌حل‌های جهانی",globalText:"حمایت تجارتی، مشوره و خدمات دیجیتالی.",
+contactTitle:"با ما تماس بگیرید",
+contactText:"برای معلومات و درخواست خدمات از طریق واتساپ با ما تماس بگیرید.",
+whatsapp:"تماس از طریق واتساپ"
+}
+};
+
+function setLanguage(lang){
+document.querySelectorAll("[data-i]").forEach(el=>{
+const key=el.getAttribute("data-i");
+if(translations[lang][key])el.textContent=translations[lang][key];
+});
+document.documentElement.lang=lang;
+document.body.classList.toggle("rtl",lang!=="en");
+}
+setLanguage("en");
+</script>
 </body>
 </html>
