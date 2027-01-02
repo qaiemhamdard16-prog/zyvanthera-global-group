@@ -21,6 +21,45 @@ h2{color:#e0bd66}
 .service{background:#102638;border:1px solid #92743b;border-radius:10px;padding:22px;width:260px}
 .service h3{color:#e0bd66}
 .btn{display:inline-block;background:#c9a34a;color:#071522;padding:12px 25px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:15px}
+
+<section id="customer-form">
+<h2>Customer Request Form</h2>
+<p>Send us your service request.</p>
+
+<form onsubmit="sendRequest(event)">
+<input id="customerName" type="text" placeholder="Your Full Name" required style="padding:12px;width:100%;margin:8px 0;">
+<input id="customerPhone" type="tel" placeholder="Your WhatsApp Number" required style="padding:12px;width:100%;margin:8px 0;">
+
+<select id="serviceType" required style="padding:12px;width:100%;margin:8px 0;">
+<option value="">Select a Service</option>
+<option>English Learning</option>
+<option>Translation</option>
+<option>Other Services</option>
+</select>
+
+<textarea id="customerMessage" placeholder="Write your message" required style="padding:12px;width:100%;margin:8px 0;"></textarea>
+
+<button type="submit" class="btn">Send Request on WhatsApp</button>
+</form>
+</section>
+
+<script>
+function sendRequest(event){
+event.preventDefault();
+const name=document.getElementById("customerName").value;
+const phone=document.getElementById("customerPhone").value;
+const service=document.getElementById("serviceType").value;
+const message=document.getElementById("customerMessage").value;
+
+const text="New Customer Request%0A"+
+"Name: "+encodeURIComponent(name)+"%0A"+
+"Phone: "+encodeURIComponent(phone)+"%0A"+
+"Service: "+encodeURIComponent(service)+"%0A"+
+"Message: "+encodeURIComponent(message);
+
+window.open("https://wa.me/93703607465?text="+text,"_blank");
+}
+</script>
 footer{text-align:center;padding:25px;background:#0b1d2b;color:#bbb;border-top:1px solid #92743b}
 </style>
 </head>
